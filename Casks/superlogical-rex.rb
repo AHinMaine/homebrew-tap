@@ -18,9 +18,6 @@ cask "superlogical-rex" do
   app "Rex.app"
   binary "#{appdir}/Rex.app/Contents/Helpers/Rex Server.rex/Contents/MacOS/rex"
 
-  # TODO(verify): bundle ID is confirmed (com.superlogical.rex), but these
-  # paths come from beta-era reports. Keep only what exists on your Mac after
-  # running Rex once (see step 2 below).
   zap trash: [
     "~/Library/Application Support/com.superlogical.rex",
     "~/Library/Application Support/rex",
